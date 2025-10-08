@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import logo from '../../assets/image/logo.png'
 import ProfileImage from '../../assets/518007685_1309167354113571_17534487643732444_n.jpg'
 import { HiHome, HiMagnifyingGlass, HiStar, HiPlayCircle, HiTv } from "react-icons/hi2";

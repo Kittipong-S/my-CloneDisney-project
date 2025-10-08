@@ -1,4 +1,4 @@
-import React from 'react'
+
 import GeneresList from './constatn/GeneresList'
 import MovieList from './MovieList'
 

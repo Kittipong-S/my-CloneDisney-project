@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react'
+import{ useEffect, useRef, useState } from 'react'
 import { HiChevronRight,HiChevronLeft } from "react-icons/hi2";
 import GobalApi from '../../sevice/GlobalApi'
 const IMAGE_BASE_URL ='https://image.tmdb.org/t/p/original'

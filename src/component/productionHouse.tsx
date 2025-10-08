@@ -1,4 +1,4 @@
-import React from 'react'
+
 import disney from '../assets/image/disney.png'
 import marvel from '../assets/image/marvel.png'
 import nationalG from '../assets/image/nationalG.png'

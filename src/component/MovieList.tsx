@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from 'react'
+import { useEffect, useState, useRef } from 'react'
 import GlobalApi from '../sevice/GlobalApi'
 import MovieCard from './MovieCard'
 import { HiChevronRight, HiChevronLeft } from "react-icons/hi2";
