@@ -6,7 +6,7 @@ import  HrmovieCard from './HrmovieCard';
 
 function MovieList({ genreId,index_ }) {
     const [movieList, setMovieList] = useState([])
-    const screemWindow = window.innerWidth
+    // const screemWindow = window.innerWidth
     const elementRef = useRef(null);
     useEffect(() => {
         getmovieBygenreId()
